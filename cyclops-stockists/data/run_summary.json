@@ -1,17 +1,17 @@
 {
- "started_at": "2026-11-23T15:12:46Z",
+ "started_at": "2026-11-24T15:10:05Z",
  "banners": {
   "newworld": {
    "stores_checked": 149,
-   "stores_with_cyclops": 148,
-   "lines": 889,
+   "stores_with_cyclops": 147,
+   "lines": 879,
    "errors": 0,
    "requests": 152
   },
   "paknsave": {
    "stores_checked": 58,
    "stores_with_cyclops": 58,
-   "lines": 252,
+   "lines": 251,
    "errors": 0,
    "requests": 61
   }
@@ -25,10 +25,11 @@
  "new_product_ids": [],
  "dropped_stores": [],
  "pending_removal": [
-  "New World Ngaruawahia (1/3)"
+  "New World Merrilands (1/3)",
+  "New World Inglewood (1/3)"
  ],
  "added_stores": [],
- "variety_changes": 38,
+ "variety_changes": 35,
  "sheet": {
   "rows": 215,
   "rows_with_varieties": 200,
@@ -36,8 +37,8 @@
   "unknown_columns": [],
   "variety_columns": 15
  },
- "finished_at": "2026-11-23T15:23:18Z",
- "duration_s": 632,
+ "finished_at": "2026-11-24T15:20:44Z",
+ "duration_s": 639,
  "stores_total": 422,
  "stores_by_banner": {
   "Farro": 7,
