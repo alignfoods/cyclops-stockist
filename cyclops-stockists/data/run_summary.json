@@ -1,17 +1,17 @@
 {
- "started_at": "2026-11-26T15:10:29Z",
+ "started_at": "2026-11-27T15:03:58Z",
  "banners": {
   "newworld": {
    "stores_checked": 149,
    "stores_with_cyclops": 148,
-   "lines": 897,
+   "lines": 895,
    "errors": 0,
    "requests": 152
   },
   "paknsave": {
    "stores_checked": 58,
-   "stores_with_cyclops": 58,
-   "lines": 255,
+   "stores_with_cyclops": 57,
+   "lines": 256,
    "errors": 0,
    "requests": 61
   }
@@ -25,10 +25,11 @@
  "new_product_ids": [],
  "dropped_stores": [],
  "pending_removal": [
-  "New World Turangi (2/3)"
+  "New World Stokes Valley (1/3)",
+  "PAK'nSAVE Kaitaia (1/3)"
  ],
  "added_stores": [],
- "variety_changes": 32,
+ "variety_changes": 23,
  "sheet": {
   "rows": 215,
   "rows_with_varieties": 200,
@@ -36,8 +37,8 @@
   "unknown_columns": [],
   "variety_columns": 15
  },
- "finished_at": "2026-11-26T15:21:12Z",
- "duration_s": 643,
+ "finished_at": "2026-11-27T15:14:16Z",
+ "duration_s": 618,
  "stores_total": 422,
  "stores_by_banner": {
   "Farro": 7,
