@@ -1,17 +1,17 @@
 {
- "started_at": "2026-11-28T14:56:53Z",
+ "started_at": "2026-11-29T14:56:38Z",
  "banners": {
   "newworld": {
    "stores_checked": 149,
    "stores_with_cyclops": 148,
-   "lines": 903,
+   "lines": 883,
    "errors": 0,
    "requests": 152
   },
   "paknsave": {
    "stores_checked": 58,
    "stores_with_cyclops": 58,
-   "lines": 256,
+   "lines": 253,
    "errors": 0,
    "requests": 61
   }
@@ -23,12 +23,12 @@
  },
  "warnings": [],
  "new_product_ids": [],
- "dropped_stores": [],
- "pending_removal": [
-  "New World Stokes Valley (2/3)"
+ "dropped_stores": [
+  "New World Stokes Valley"
  ],
+ "pending_removal": [],
  "added_stores": [],
- "variety_changes": 24,
+ "variety_changes": 28,
  "sheet": {
   "rows": 215,
   "rows_with_varieties": 200,
@@ -36,14 +36,14 @@
   "unknown_columns": [],
   "variety_columns": 15
  },
- "finished_at": "2026-11-28T15:07:31Z",
- "duration_s": 638,
- "stores_total": 422,
+ "finished_at": "2026-11-29T15:07:01Z",
+ "duration_s": 622,
+ "stores_total": 421,
  "stores_by_banner": {
   "Farro": 7,
   "FreshChoice": 27,
   "Moore Wilson's": 1,
-  "New World": 149,
+  "New World": 148,
   "PAK'nSAVE": 58,
   "Reduced To Clear": 14,
   "Woolworths": 166
