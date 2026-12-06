@@ -1,17 +1,17 @@
 {
- "started_at": "2026-12-05T21:52:49Z",
+ "started_at": "2026-12-06T21:49:50Z",
  "banners": {
   "newworld": {
    "stores_checked": 149,
-   "stores_with_cyclops": 149,
-   "lines": 919,
+   "stores_with_cyclops": 148,
+   "lines": 887,
    "errors": 0,
    "requests": 152
   },
   "paknsave": {
    "stores_checked": 58,
    "stores_with_cyclops": 57,
-   "lines": 260,
+   "lines": 258,
    "errors": 0,
    "requests": 61
   }
@@ -25,10 +25,11 @@
  "new_product_ids": [],
  "dropped_stores": [],
  "pending_removal": [
-  "PAK'nSAVE Whanganui (1/3)"
+  "New World Inglewood (1/3)",
+  "PAK'nSAVE Whanganui (2/3)"
  ],
  "added_stores": [],
- "variety_changes": 34,
+ "variety_changes": 37,
  "sheet": {
   "rows": 215,
   "rows_with_varieties": 200,
@@ -36,8 +37,8 @@
   "unknown_columns": [],
   "variety_columns": 15
  },
- "finished_at": "2026-12-05T22:03:20Z",
- "duration_s": 631,
+ "finished_at": "2026-12-06T22:00:23Z",
+ "duration_s": 633,
  "stores_total": 422,
  "stores_by_banner": {
   "Farro": 7,
