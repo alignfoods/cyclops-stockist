@@ -1,17 +1,17 @@
 {
- "started_at": "2026-12-08T03:30:07Z",
+ "started_at": "2026-12-09T00:40:39Z",
  "banners": {
   "newworld": {
    "stores_checked": 149,
    "stores_with_cyclops": 149,
-   "lines": 923,
+   "lines": 927,
    "errors": 0,
    "requests": 152
   },
   "paknsave": {
    "stores_checked": 58,
    "stores_with_cyclops": 58,
-   "lines": 266,
+   "lines": 268,
    "errors": 0,
    "requests": 61
   }
@@ -26,7 +26,7 @@
  "dropped_stores": [],
  "pending_removal": [],
  "added_stores": [],
- "variety_changes": 50,
+ "variety_changes": 20,
  "sheet": {
   "rows": 215,
   "rows_with_varieties": 200,
@@ -34,8 +34,8 @@
   "unknown_columns": [],
   "variety_columns": 15
  },
- "finished_at": "2026-12-08T03:40:43Z",
- "duration_s": 635,
+ "finished_at": "2026-12-09T00:51:03Z",
+ "duration_s": 624,
  "stores_total": 422,
  "stores_by_banner": {
   "Farro": 7,
