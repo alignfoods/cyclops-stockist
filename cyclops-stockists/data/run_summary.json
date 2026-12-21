@@ -1,16 +1,16 @@
 {
- "started_at": "2026-12-20T18:19:50Z",
+ "started_at": "2026-12-21T22:03:07Z",
  "banners": {
   "newworld": {
    "stores_checked": 149,
-   "stores_with_cyclops": 148,
-   "lines": 893,
+   "stores_with_cyclops": 147,
+   "lines": 890,
    "errors": 0,
    "requests": 152
   },
   "paknsave": {
    "stores_checked": 58,
-   "stores_with_cyclops": 56,
+   "stores_with_cyclops": 58,
    "lines": 246,
    "errors": 0,
    "requests": 61
@@ -23,15 +23,15 @@
  },
  "warnings": [],
  "new_product_ids": [],
- "dropped_stores": [
+ "dropped_stores": [],
+ "pending_removal": [
+  "New World Onekawa (1/3)",
+  "New World Pahiatua (1/3)"
+ ],
+ "added_stores": [
   "New World Stokes Valley"
  ],
- "pending_removal": [
-  "PAK'nSAVE Taupo (1/3)",
-  "PAK'nSAVE Napier City (2/3)"
- ],
- "added_stores": [],
- "variety_changes": 29,
+ "variety_changes": 66,
  "sheet": {
   "rows": 215,
   "rows_with_varieties": 200,
@@ -39,14 +39,14 @@
   "unknown_columns": [],
   "variety_columns": 15
  },
- "finished_at": "2026-12-20T18:30:22Z",
- "duration_s": 632,
- "stores_total": 421,
+ "finished_at": "2026-12-21T22:13:46Z",
+ "duration_s": 639,
+ "stores_total": 422,
  "stores_by_banner": {
   "Farro": 7,
   "FreshChoice": 27,
   "Moore Wilson's": 1,
-  "New World": 148,
+  "New World": 149,
   "PAK'nSAVE": 58,
   "Reduced To Clear": 14,
   "Woolworths": 166
