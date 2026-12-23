@@ -1,17 +1,17 @@
 {
- "started_at": "2026-12-22T20:24:41Z",
+ "started_at": "2026-12-23T19:56:35Z",
  "banners": {
   "newworld": {
    "stores_checked": 149,
-   "stores_with_cyclops": 147,
-   "lines": 872,
+   "stores_with_cyclops": 148,
+   "lines": 889,
    "errors": 0,
    "requests": 152
   },
   "paknsave": {
    "stores_checked": 58,
    "stores_with_cyclops": 58,
-   "lines": 240,
+   "lines": 247,
    "errors": 0,
    "requests": 61
   }
@@ -23,13 +23,12 @@
  },
  "warnings": [],
  "new_product_ids": [],
- "dropped_stores": [],
- "pending_removal": [
-  "New World Onekawa (2/3)",
-  "New World Pahiatua (2/3)"
+ "dropped_stores": [
+  "New World Pahiatua"
  ],
+ "pending_removal": [],
  "added_stores": [],
- "variety_changes": 55,
+ "variety_changes": 60,
  "sheet": {
   "rows": 215,
   "rows_with_varieties": 200,
@@ -37,14 +36,14 @@
   "unknown_columns": [],
   "variety_columns": 15
  },
- "finished_at": "2026-12-22T20:35:23Z",
- "duration_s": 642,
- "stores_total": 422,
+ "finished_at": "2026-12-23T20:07:19Z",
+ "duration_s": 645,
+ "stores_total": 421,
  "stores_by_banner": {
   "Farro": 7,
   "FreshChoice": 27,
   "Moore Wilson's": 1,
-  "New World": 149,
+  "New World": 148,
   "PAK'nSAVE": 58,
   "Reduced To Clear": 14,
   "Woolworths": 166

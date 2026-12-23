@@ -1,12 +1,9 @@
 {
- "empty_runs": {
-  "newworld-997b5318-0d47-4eac-b4ec-bbbd9feb8ae3": 2,
-  "newworld-b01a01ac-d6ef-45ef-b9fe-d66036d55b56": 2
- },
+ "empty_runs": {},
  "discovered": {},
  "last_success": {
-  "newworld": "2026-12-22T20:32:19Z",
-  "paknsave": "2026-12-22T20:35:22Z",
-  "sheet": "2026-12-22T20:35:23Z"
+  "newworld": "2026-12-23T20:04:11Z",
+  "paknsave": "2026-12-23T20:07:18Z",
+  "sheet": "2026-12-23T20:07:19Z"
  }
 }
