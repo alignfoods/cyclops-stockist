@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T20:07:19Z",
+ "generated_at": "2026-12-24T19:58:01Z",
  "brand": "Cyclops",
  "varieties": [
   {
@@ -9185,16 +9185,16 @@
  ],
  "sources": {
   "newworld": {
-   "status": "ok",
+   "status": "failed: non-JSON response from https://www.newworld.co.nz/api/user/get-current-user (bot challenge?)",
    "last_success": "2026-12-23T20:04:11Z"
   },
   "paknsave": {
-   "status": "ok",
+   "status": "failed: non-JSON response from https://www.paknsave.co.nz/api/user/get-current-user (bot challenge?)",
    "last_success": "2026-12-23T20:07:18Z"
   },
   "sheet": {
    "status": "ok",
-   "last_success": "2026-12-23T20:07:19Z"
+   "last_success": "2026-12-24T19:58:01Z"
   }
  }
 }

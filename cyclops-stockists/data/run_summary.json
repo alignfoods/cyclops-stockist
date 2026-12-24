@@ -1,34 +1,17 @@
 {
- "started_at": "2026-12-23T19:56:35Z",
- "banners": {
-  "newworld": {
-   "stores_checked": 149,
-   "stores_with_cyclops": 148,
-   "lines": 889,
-   "errors": 0,
-   "requests": 152
-  },
-  "paknsave": {
-   "stores_checked": 58,
-   "stores_with_cyclops": 58,
-   "lines": 247,
-   "errors": 0,
-   "requests": 61
-  }
- },
+ "started_at": "2026-12-24T19:57:59Z",
+ "banners": {},
  "sources": {
-  "newworld": "ok",
-  "paknsave": "ok",
+  "newworld": "failed: non-JSON response from https://www.newworld.co.nz/api/user/get-current-user (bot challenge?)",
+  "paknsave": "failed: non-JSON response from https://www.paknsave.co.nz/api/user/get-current-user (bot challenge?)",
   "sheet": "ok"
  },
  "warnings": [],
  "new_product_ids": [],
- "dropped_stores": [
-  "New World Pahiatua"
- ],
+ "dropped_stores": [],
  "pending_removal": [],
  "added_stores": [],
- "variety_changes": 60,
+ "variety_changes": 0,
  "sheet": {
   "rows": 215,
   "rows_with_varieties": 200,
@@ -36,8 +19,8 @@
   "unknown_columns": [],
   "variety_columns": 15
  },
- "finished_at": "2026-12-23T20:07:19Z",
- "duration_s": 645,
+ "finished_at": "2026-12-24T19:58:01Z",
+ "duration_s": 2,
  "stores_total": 421,
  "stores_by_banner": {
   "Farro": 7,
