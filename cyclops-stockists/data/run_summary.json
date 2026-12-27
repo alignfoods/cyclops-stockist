@@ -1,5 +1,5 @@
 {
- "started_at": "2026-12-26T18:50:06Z",
+ "started_at": "2026-12-27T18:51:01Z",
  "banners": {},
  "sources": {
   "newworld": "failed: non-JSON response from https://www.newworld.co.nz/api/user/get-current-user (bot challenge?)",
@@ -19,8 +19,8 @@
   "unknown_columns": [],
   "variety_columns": 15
  },
- "finished_at": "2026-12-26T18:50:08Z",
- "duration_s": 2,
+ "finished_at": "2026-12-27T18:51:04Z",
+ "duration_s": 3,
  "stores_total": 421,
  "stores_by_banner": {
   "Farro": 7,
