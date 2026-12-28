@@ -1,7 +1,7 @@
-## Cyclops stockists run 2026-12-27T18:51:01Z
+## Cyclops stockists run 2026-12-28T23:47:57Z
 
 - Stores on map: **421** (Farro 7, FreshChoice 27, Moore Wilson's 1, New World 148, PAK'nSAVE 58, Reduced To Clear 14, Woolworths 166)
-- Duration: 3 s
+- Duration: 2 s
 - Source `newworld`: failed: non-JSON response from https://www.newworld.co.nz/api/user/get-current-user (bot challenge?)
 - Source `paknsave`: failed: non-JSON response from https://www.paknsave.co.nz/api/user/get-current-user (bot challenge?)
 - Source `sheet`: ok
