@@ -1,4 +1,4 @@
-## Cyclops stockists run 2026-12-28T23:47:57Z
+## Cyclops stockists run 2026-12-29T21:10:56Z
 
 - Stores on map: **421** (Farro 7, FreshChoice 27, Moore Wilson's 1, New World 148, PAK'nSAVE 58, Reduced To Clear 14, Woolworths 166)
 - Duration: 2 s

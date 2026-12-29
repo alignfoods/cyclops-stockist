@@ -1,5 +1,5 @@
 {
- "started_at": "2026-12-28T23:47:57Z",
+ "started_at": "2026-12-29T21:10:56Z",
  "banners": {},
  "sources": {
   "newworld": "failed: non-JSON response from https://www.newworld.co.nz/api/user/get-current-user (bot challenge?)",
@@ -19,7 +19,7 @@
   "unknown_columns": [],
   "variety_columns": 15
  },
- "finished_at": "2026-12-28T23:47:59Z",
+ "finished_at": "2026-12-29T21:10:58Z",
  "duration_s": 2,
  "stores_total": 421,
  "stores_by_banner": {
